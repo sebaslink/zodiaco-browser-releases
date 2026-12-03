@@ -6,7 +6,7 @@
 
 ## Descarga para Windows (`.exe`)
 
-- **Instalador directo (`v0.1.4` · Windows 10/11 64-bit):** [**Descargar `Zodiaco-Browser-Setup-0.1.4.exe`**](https://github.com/sebaslink/zodiaco-browser-releases/releases/download/v0.1.4/Zodiaco-Browser-Setup-0.1.4.exe)
+- **Instalador directo (`v0.1.5` · Windows 10/11 64-bit):** [**Descargar `Zodiaco-Browser-Setup-0.1.5.exe`**](https://github.com/sebaslink/zodiaco-browser-releases/releases/download/v0.1.5/Zodiaco-Browser-Setup-0.1.5.exe)
 - **Todas las versiones y actualizaciones:** [**GitHub Releases (última versión)**](https://github.com/sebaslink/zodiaco-browser-releases/releases/latest)
 
 > **Incluye:** soporte **Widevine DRM** listo para usar (Spotify Web y streaming) y **actualizaciones automáticas** integradas (en modo automático o manual desde el menú **`ZODIACO ▾`**).  
